@@ -190,7 +190,7 @@ jobs:
           name: front-sonar
           path: front/coverage/microcrm
       - name: Analyser avec SonarQube Cloud
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
         with:
